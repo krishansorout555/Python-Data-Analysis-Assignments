@@ -1,0 +1,52 @@
+
+FPL23 - Student Performance Analytics
+=====================================
+
+SAMPLE 1: Normal Records
+-----------------------
+Input:
+4
+Rahul 80 85 90 90
+Aman 70 75 80 80
+Priya 90 95 85 95
+Rohit 30 50 60 80
+
+Output:
+Class Average: 71.67
+Topper: Priya 90.00
+Students Passed: 3
+Failed Students: Rohit
+Report saved to student_report.csv
+
+
+SAMPLE 2: Topper Tie
+--------------------
+Input:
+3
+Rahul 90 80 70 90
+Aman 80 90 70 85
+Priya 60 60 60 80
+
+Output:
+Class Average: 74.44
+Topper: Rahul 80.00
+Students Passed: 3
+Failed Students: None
+Report saved to student_report.csv
+
+
+SAMPLE 3: Attendance Failure
+----------------------------
+Input:
+4
+Rahul 80 80 80 90
+Aman 90 90 90 60
+Priya 50 60 70 80
+Karan 70 75 80 85
+
+Output:
+Class Average: 75.42
+Topper: Aman 90.00
+Students Passed: 2
+Failed Students: Aman Priya
+Report saved to student_report.csv
