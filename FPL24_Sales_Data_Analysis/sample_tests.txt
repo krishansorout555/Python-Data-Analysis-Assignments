@@ -1,0 +1,52 @@
+TEST CASE 1
+Input:
+4
+Laptop Electronics 2 50000
+Mouse Electronics 5 500
+Chair Furniture 3 2000
+Table Furniture 2 5000
+
+Expected Output:
+Total Revenue: 121500.00
+Top Product: Laptop 100000.00
+Category-wise Revenue:
+Electronics 102500.00
+Furniture 19000.00
+Report saved to category_report.csv
+Chart saved to category_sales.png
+
+
+TEST CASE 2
+Input:
+4
+Phone Electronics 2 10000
+Phone Electronics 3 10000
+Book Stationery 5 200
+Pen Stationery 10 20
+
+Expected Output:
+Total Revenue: 52500.00
+Top Product: Phone 50000.00
+Category-wise Revenue:
+Electronics 50000.00
+Stationery 2500.00
+Report saved to category_report.csv
+Chart saved to category_sales.png
+
+
+TEST CASE 3
+Input:
+4
+Apple Fruit 10 100
+Banana Fruit 5 200
+Mango Fruit 2 500
+Pen Stationery 10 100
+
+Expected Output:
+Total Revenue: 4000.00
+Top Product: Apple 1000.00
+Category-wise Revenue:
+Fruit 3000.00
+Stationery 1000.00
+Report saved to category_report.csv
+Chart saved to category_sales.png
