@@ -1,0 +1,45 @@
+
+FPL22 - Sales Visualization
+===========================
+
+SAMPLE 1: Normal Sales
+----------------------
+Input:
+4
+January 100
+February 200
+March 150
+April 200
+
+Output:
+Total Sales: 650.00
+Highest Sales: February
+Charts saved successfully
+
+
+SAMPLE 2: Different Sales Values
+--------------------------------
+Input:
+3
+Alpha 50
+Beta 100
+Gamma 75
+
+Output:
+Total Sales: 225.00
+Highest Sales: Beta
+Charts saved successfully
+
+
+SAMPLE 3: Tied Highest Sales
+----------------------------
+Input:
+3
+Alpha 100
+Beta 100
+Gamma 50
+
+Output:
+Total Sales: 250.00
+Highest Sales: Alpha
+Charts saved successfully
