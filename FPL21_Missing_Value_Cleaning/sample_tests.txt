@@ -1,0 +1,57 @@
+
+FPL21 - Missing-Value Cleaning and Group Summary
+================================================
+
+SAMPLE 1: Missing Values
+-----------------------
+Input:
+5
+A 10
+A NA
+B 20
+B 30
+B NA
+
+Output:
+Missing Values Filled: 2
+Category Averages:
+A 10.00
+B 25.00
+Cleaned data saved to cleaned_data.csv
+
+
+SAMPLE 2: No Missing Values
+---------------------------
+Input:
+4
+B 20
+A 10
+B 40
+A 30
+
+Output:
+Missing Values Filled: 0
+Category Averages:
+A 20.00
+B 30.00
+Cleaned data saved to cleaned_data.csv
+
+
+SAMPLE 3: Multiple Categories
+-----------------------------
+Input:
+6
+Fruit 10
+Fruit NA
+Vegetable 20
+Vegetable 40
+Dairy NA
+Dairy 30
+
+Output:
+Missing Values Filled: 2
+Category Averages:
+Dairy 30.00
+Fruit 10.00
+Vegetable 30.00
+Cleaned data saved to cleaned_data.csv
